@@ -4,7 +4,6 @@ import java.nio.channels.Channels;
 import java.nio.channels.ReadableByteChannel;
 import java.nio.file.Files;
 import java.nio.file.Paths;
-
 public class Main {
     private static final String IN_FILE_TXT = "inFile.txt";
     private static final String PATH_TO_MUSIC = "music/";
